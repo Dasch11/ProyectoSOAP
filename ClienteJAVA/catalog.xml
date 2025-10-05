@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog" prefer="system">
+    <system systemId="http://localhost:8080/ServicioWev_SOAP/WSConversionUnidades?Tester" uri="src/conf/xml-resources/web-service-references/WSConversionUnidades_Tester/wsdl/localhost_8080/ServicioWev_SOAP/WSConversionUnidades.tester"/>
+    <system systemId="http://localhost:8080/ServicioWev_SOAP/WSConversionUnidades?WSDL" uri="src/conf/xml-resources/web-service-references/WSConversionUnidades/wsdl/localhost_8080/ServicioWev_SOAP/WSConversionUnidades.wsdl"/>
+    <system systemId="http://localhost:8080/ServicioWev_SOAP/WSConversionUnidades?xsd=1" uri="src/conf/xml-resources/web-service-references/WSConversionUnidades/wsdl/localhost_8080/ServicioWev_SOAP/WSConversionUnidades.xsd_1.xsd"/>
+    <system systemId="http://localhost:8080/ServicioWev_SOAP/WSOperaciones?WSDL" uri="src/conf/xml-resources/web-service-references/WSOperaciones/wsdl/localhost_8080/ServicioWev_SOAP/WSOperaciones.wsdl"/>
+    <system systemId="http://localhost:8080/ServicioWev_SOAP/WSOperaciones?xsd=1" uri="src/conf/xml-resources/web-service-references/WSOperaciones/wsdl/localhost_8080/ServicioWev_SOAP/WSOperaciones.xsd_1.xsd"/>
+    <system systemId="http://localhost:8080/ServicioWev_SOAP/WSCalculadora?WSDL" uri="src/conf/xml-resources/web-service-references/WSCalculadora/wsdl/localhost_8080/ServicioWev_SOAP/WSCalculadora.wsdl"/>
+    <system systemId="http://localhost:8080/ServicioWev_SOAP/WSCalculadora?xsd=1" uri="src/conf/xml-resources/web-service-references/WSCalculadora/wsdl/localhost_8080/ServicioWev_SOAP/WSCalculadora.xsd_1.xsd"/>
+</catalog>

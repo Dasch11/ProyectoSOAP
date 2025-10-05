@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?><!-- Published by JAX-WS RI (http://jax-ws.java.net). RI's version is Metro/2.3.2-b608 (trunk-7979; 2015-01-21T12:50:19+0000) JAXWS-RI/2.2.11-b150120.1832 JAXWS-API/2.2.12 JAXB-RI/2.2.12-b141219.1637 JAXB-API/2.2.13-b141020.1521 svn-revision#unknown. --><xs:schema xmlns:tns="http://ws/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0" targetNamespace="http://ws/">
+
+<xs:element name="Celsius_a_Fahrenheiit" type="tns:Celsius_a_Fahrenheiit"/>
+
+<xs:element name="Celsius_a_FahrenheiitResponse" type="tns:Celsius_a_FahrenheiitResponse"/>
+
+<xs:element name="Fahrenheit_a_Celsius" type="tns:Fahrenheit_a_Celsius"/>
+
+<xs:element name="Fahrenheit_a_CelsiusResponse" type="tns:Fahrenheit_a_CelsiusResponse"/>
+
+<xs:element name="Km_a_Millas" type="tns:Km_a_Millas"/>
+
+<xs:element name="Km_a_MillasResponse" type="tns:Km_a_MillasResponse"/>
+
+<xs:element name="Millas_a_Km" type="tns:Millas_a_Km"/>
+
+<xs:element name="Millas_a_KmResponse" type="tns:Millas_a_KmResponse"/>
+
+<xs:complexType name="Fahrenheit_a_Celsius">
+<xs:sequence>
+<xs:element name="fahrenheit" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="Fahrenheit_a_CelsiusResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="Km_a_Millas">
+<xs:sequence>
+<xs:element name="kilometros" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="Km_a_MillasResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="Millas_a_Km">
+<xs:sequence>
+<xs:element name="millas" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="Millas_a_KmResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="Celsius_a_Fahrenheiit">
+<xs:sequence>
+<xs:element name="celsius" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="Celsius_a_FahrenheiitResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+</xs:schema>
